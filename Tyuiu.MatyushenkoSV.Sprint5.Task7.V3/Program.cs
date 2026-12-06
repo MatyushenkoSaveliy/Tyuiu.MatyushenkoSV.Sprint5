@@ -31,7 +31,7 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
-            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("***************************************************************************"); 
 
             string pathSaveFile = ds.LoadDataAndSave(path);
             Console.WriteLine("Результат сохранён в файле: " + pathSaveFile);
