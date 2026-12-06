@@ -17,7 +17,7 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3.Lib
                 File.Delete(pathSaveFile);
             }
 
-            string text = File.ReadAllText(path);
+            string text = File.ReadAllText(path); 
             StringBuilder sb = new StringBuilder();
 
             foreach (char c in text)
