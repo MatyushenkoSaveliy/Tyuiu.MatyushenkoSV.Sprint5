@@ -6,7 +6,7 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3
 {
     internal class Program
     {
-        static void Main(string[] args) 
+        static void Main(string[] args)
         {
             DataService ds = new DataService();
 
@@ -26,12 +26,12 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-            string path = Path.Combine(@"C:\", "DataSprint5", "InPutDataFileTask7V3.txt"); 
+            string path = Path.Combine(@"C:\", "DataSprint5", "InPutDataFileTask7V3.txt");
             Console.WriteLine("Данные находятся в файле: " + path);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
-            Console.WriteLine("***************************************************************************"); 
+            Console.WriteLine("***************************************************************************");
 
             string pathSaveFile = ds.LoadDataAndSave(path);
             Console.WriteLine("Результат сохранён в файле: " + pathSaveFile);

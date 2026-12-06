@@ -12,12 +12,12 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3.Lib
             string pathSaveFile = Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V3.txt");
 
             FileInfo fileInfo = new FileInfo(pathSaveFile);
-            if (fileInfo.Exists) 
+            if (fileInfo.Exists)
             {
                 File.Delete(pathSaveFile);
             }
 
-            string text = File.ReadAllText(path); 
+            string text = File.ReadAllText(path);
             StringBuilder sb = new StringBuilder();
 
             foreach (char c in text)
