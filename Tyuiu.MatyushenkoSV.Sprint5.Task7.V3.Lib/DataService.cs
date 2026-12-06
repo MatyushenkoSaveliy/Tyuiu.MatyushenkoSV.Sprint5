@@ -12,7 +12,7 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3.Lib
             string pathSaveFile = Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V3.txt");
 
             FileInfo fileInfo = new FileInfo(pathSaveFile);
-            if (fileInfo.Exists)
+            if (fileInfo.Exists) 
             {
                 File.Delete(pathSaveFile);
             }
@@ -22,7 +22,7 @@ namespace Tyuiu.MatyushenkoSV.Sprint5.Task7.V3.Lib
 
             foreach (char c in text)
             {
-                if (!((c >= 'а' && c <= 'я') || (c >= 'А' && c <= 'Я') || c == 'ё' || c == 'Ё'))
+                if (!((c >= '\u0430' && c <= '\u044F') || (c >= '\u0410' && c <= '\u042F') || c == '\u0451' || c == '\u0401'))
                 {
                     sb.Append(c);
                 }
